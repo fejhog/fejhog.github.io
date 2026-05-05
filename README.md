@@ -99,7 +99,7 @@ Cached narration content on our proxy server is automatically expired after 30 d
 
 ## 7. Children's Privacy
 
-TellMe is not directed at children under the age of 13. We do not knowingly collect any personal information from children. Because the app does not require account creation or any personal data submission, the practical risk is low — but if you believe a child has provided personal information to us in any way, please contact us at jdeff@foxcitiesconsulting.com and we will take appropriate action.
+TellMe is not directed at children under the age of 13. We do not knowingly collect any personal information from children. Because the app does not require account creation or any personal data submission, the practical risk is low — but if you believe a child has provided personal information to us in any way, please contact us at jeff@foxcitiesconsulting.com and we will take appropriate action.
 
 ---
 
@@ -133,7 +133,7 @@ We will never sell your data to data brokers, advertisers, or any other third pa
 
 We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top of this document and post the revised policy at the URL below. For material changes, we will provide an in-app notice. Your continued use of the app after any change constitutes your acceptance of the updated policy.
 
-Current policy always available at: [yourappwebsite.com]/privacy
+Current policy always available at: https://fejhog.github.io/
 
 ---
 
@@ -142,7 +142,7 @@ Current policy always available at: [yourappwebsite.com]/privacy
 If you have questions, concerns, or requests related to this Privacy Policy, please contact us:
 
 **Email:** jeff@foxcitiesconsulting.com 
-**Website:** [yourappwebsite.com]
+**Website:** https://fejhog.github.io/
 
 We aim to respond to all privacy inquiries within 7 business days.
 
