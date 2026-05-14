@@ -1,17 +1,17 @@
-# TellMe — Privacy Policy
+# HearAbout — Privacy Policy
 
 *Effective date: April 2026*
 *Last updated: April 2026*
 
 ---
 
-> **Quick summary:** TellMe is a privacy-first app. We do not require you to create an account. We do not collect your name, email address, or any personally identifying information. Your location is used only on your device to detect nearby points of interest — it is never sent to our servers. We do not sell, share, or monetize your data in any way. The full policy below explains everything in detail.
+> **Quick summary:** HearAbout is a privacy-first app. We do not require you to create an account. We do not collect your name, email address, or any personally identifying information. Your location is used only on your device to detect nearby points of interest — it is never sent to our servers. We do not sell, share, or monetize your data in any way. The full policy below explains everything in detail.
 
 ---
 
 ## 1. About This Policy
 
-This Privacy Policy explains how TellMe ("we," "our," or "the app") handles information when you use our iOS application. We have written it in plain English because we believe you have a right to understand exactly what happens with your data — not just a right to be shown legal text.
+This Privacy Policy explains how HearAbout ("we," "our," or "the app") handles information when you use our iOS application. We have written it in plain English because we believe you have a right to understand exactly what happens with your data — not just a right to be shown legal text.
 
 If you have questions about anything in this policy, please contact us at jeff@foxcitiesconsulting.com.
 
@@ -21,7 +21,7 @@ If you have questions about anything in this policy, please contact us at jeff@f
 
 ### 2.1 Location data
 
-TellMe requests access to your precise location while you are using the app and, optionally, while the app is running in the background. This is the core function of the app: detecting nearby points of interest as you drive and playing relevant audio narrations.
+HearAbout requests access to your precise location while you are using the app and, optionally, while the app is running in the background. This is the core function of the app: detecting nearby points of interest as you drive and playing relevant audio narrations.
 
 Your location data is processed entirely on your device. It is not transmitted to our servers, not stored in any database we control, and not shared with any third party for analytics, advertising, or any other purpose. When you close the app, no location history is retained by us.
 
@@ -99,7 +99,7 @@ Cached narration content on our proxy server is automatically expired after 30 d
 
 ## 7. Children's Privacy
 
-TellMe is not directed at children under the age of 13. We do not knowingly collect any personal information from children. Because the app does not require account creation or any personal data submission, the practical risk is low — but if you believe a child has provided personal information to us in any way, please contact us at jeff@foxcitiesconsulting.com and we will take appropriate action.
+HearAbout is not directed at children under the age of 13. We do not knowingly collect any personal information from children. Because the app does not require account creation or any personal data submission, the practical risk is low — but if you believe a child has provided personal information to us in any way, please contact us at jeff@foxcitiesconsulting.com and we will take appropriate action.
 
 ---
 
@@ -123,7 +123,7 @@ You can delete all locally stored app data at any time by deleting the app from 
 
 ## 9. Tracking and Advertising
 
-TellMe does not use advertising identifiers, does not participate in cross-app tracking, and does not display third-party advertisements. If you are prompted by iOS to allow or deny tracking when you install the app, you may safely deny it — the app does not use tracking for any purpose.
+HearAbout does not use advertising identifiers, does not participate in cross-app tracking, and does not display third-party advertisements. If you are prompted by iOS to allow or deny tracking when you install the app, you may safely deny it — the app does not use tracking for any purpose.
 
 We will never sell your data to data brokers, advertisers, or any other third party.
 
