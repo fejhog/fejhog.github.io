@@ -25,7 +25,7 @@ HearAbout requests access to your precise location while you are using the app a
 
 During a trip, HearAbout uses your location to find nearby places and tell you about them. To do this, it sends your location to Apple Maps and Wikidata, and the locations of nearby places to Wikipedia. We do not receive or store your location on our server.
 
-Places you hear about are saved in your listening history on your iPhone, with the time and the place's location. The history is removed if you delete the app.
+Places you hear about are saved in your listening history on your iPhone, with the time and the place's location. For each trip on which you hear about a place, the app also saves the route you took, so it can show the trip on a map. The route can show where the trip started and ended. Entries older than one year are deleted when the app next starts, and sooner if the history grows past 2,000 places. A route is deleted once its trip has no places left in your history. The app also remembers which places you have heard, so it can avoid repeating itself, until you clear your history. You can clear your history at any time, and deleting the app removes all of it, including routes. We do not receive your routes. If you back up your iPhone, the backup can include this information.
 
 ### 2.2 Interest preferences
 
@@ -88,15 +88,15 @@ All subscription and purchase transactions are handled entirely by Apple through
 
 ## 5. Data Storage and Security
 
-The data the app uses — your location while driving, your interest preferences, and your listening history — is stored locally on your device and protected by iOS's built-in data protection. We do not operate a user database. There is no server-side record associated with you.
+The data the app uses — your location while driving, your interest preferences, and your listening history — is stored locally on your device and protected by iOS's built-in data protection. We do not operate a user database. The only records on our server that relate to you are the request counts described below.
 
-For the narration proxy service described in Section 4.3, we store only cached narration text keyed to a point-of-interest name. Saved stories are not linked to you. Separately, our server keeps counts of requests by random app ID and IP address, to prevent overuse. If our proxy service were compromised, there would be no user data to expose.
+For the narration proxy service described in Section 4.3, we store only cached narration text keyed to a point-of-interest name. Saved stories are not linked to you. Separately, our server keeps counts of requests by random app ID and IP address, to prevent overuse.
 
 ---
 
 ## 6. Data Retention
 
-We retain essentially nothing. Because we do not collect personally identifying information and do not operate a user database, there is no personal data on our servers to retain or delete. Data stored locally on your device (preferences, listening history) remains there until you delete the app, clear app data, or restore your device.
+Our server does not hold your name, an account or your location. It holds the request counts described in Section 5. Your preferences stay on your iPhone until you delete the app. Section 2.1 explains how long your listening history is kept.
 
 Cached narration content on our proxy server is automatically expired after 30 days of inactivity and does not contain any personal information.
 
