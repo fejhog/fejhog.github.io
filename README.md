@@ -1,11 +1,11 @@
 # HearAbout — Privacy Policy
 
 *Effective date: April 2026*
-*Last updated: April 2026*
+*Last updated: December 2026*
 
 ---
 
-> **Quick summary:** HearAbout is a privacy-first app. We do not require you to create an account. We do not collect your name, email address, or any personally identifying information. Your location is used only on your device to detect nearby points of interest — it is never sent to our servers. We do not sell, share, or monetize your data in any way. The full policy below explains everything in detail.
+> **Quick summary:** HearAbout is a privacy-first app. We do not require you to create an account. We do not collect your name, email address, or any personally identifying information. Your location is used to find places near you. It is sent to Apple Maps and Wikidata to look up what is around you, and never to our own server. We do not sell, share, or monetize your data in any way. The full policy below explains everything in detail.
 
 ---
 
@@ -23,11 +23,13 @@ If you have questions about anything in this policy, please contact us at jeff@f
 
 HearAbout requests access to your precise location while you are using the app and, optionally, while the app is running in the background. This is the core function of the app: detecting nearby points of interest as you drive and playing relevant audio narrations.
 
-Your location data is processed entirely on your device. It is not transmitted to our servers, not stored in any database we control, and not shared with any third party for analytics, advertising, or any other purpose. When you close the app, no location history is retained by us.
+During a trip, HearAbout uses your location to find nearby places and tell you about them. To do this, it sends your location to Apple Maps and Wikidata, and the locations of nearby places to Wikipedia. We do not receive or store your location on our server.
+
+Places you hear about are saved in your listening history on your iPhone, with the time and the place's location. The history is removed if you delete the app.
 
 ### 2.2 Interest preferences
 
-You may select interest categories (for example: history, nature, local culture) that personalize which points of interest the app highlights. These preferences are stored locally on your device. If you choose to enable iCloud sync, your preferences are synced to your other Apple devices via Apple's iCloud service using your personal Apple ID. We never have access to this data — it passes between your devices through Apple's encrypted infrastructure only.
+You may select interest categories (for example: history, nature, local culture) that personalize which points of interest the app highlights. These preferences are stored locally on your device.
 
 ### 2.3 Listening activity
 
@@ -63,21 +65,24 @@ The app connects to a small number of external services to deliver its core feat
 
 We use Apple MapKit to retrieve map data and points of interest near your current location. Apple's own privacy policy governs how Apple handles any data associated with MapKit requests. Your location coordinates may be sent to Apple's servers as part of standard MapKit operation. For more information, see [Apple's Privacy Policy](https://www.apple.com/privacy).
 
-### 4.2 Wikipedia
+### 4.2 Wikipedia and Wikidata
 
-When the app retrieves descriptive content about a point of interest, it may query the Wikipedia API (en.wikipedia.org/api). These requests include only the name of the point of interest — no location coordinates, no user identifiers, and no personal data are included in the request. Wikipedia's API is a public, free service.
+HearAbout looks up places on Wikipedia and Wikidata, which are run by the Wikimedia Foundation. These requests can include:
 
-### 4.3 Audio narration service (if enabled)
+- your current location, to find nearby towns
+- the names and locations of places near you
 
-When AI-generated narrations are enabled, the app may send a point of interest name and a brief Wikipedia summary to a server-side proxy we operate in order to generate a spoken narration. This request contains no personal information — no name, no location coordinates, no device identifiers. The generated narration text is cached so that the same request is not repeated. This feature operates independently of your identity and is not linked to you in any way.
+The requests do not include your name, email address or an account. As with any internet request, the Wikimedia Foundation can see your IP address. Its [privacy policy](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy) covers how it handles this data.
+
+### 4.3 Story writing service
+
+To turn an article into a spoken story, HearAbout sends the place's name, its category and text from its Wikipedia article to our server. Our server uses Anthropic's Claude to write the story and may save the result, so that other listeners can hear it too. If you turn on quizzes, the app sends the place's name and the story you heard, to write a question about it.
+
+Each request includes a random ID created by the app. We use the ID and your IP address only to limit how many stories one phone or network can request. The ID is not linked to your name, and it is not an advertising identifier.
 
 ### 4.4 Apple App Store and in-app purchases
 
 All subscription and purchase transactions are handled entirely by Apple through the App Store. We do not receive or store your payment information. Apple's App Store Terms of Service and Privacy Policy govern these transactions.
-
-### 4.5 iCloud (optional)
-
-If you enable iCloud sync for your interest preferences, Apple's iCloud service transfers that data between your devices. This data is encrypted and managed solely by Apple under their iCloud Terms and Privacy Policy. We have no access to it.
 
 ---
 
@@ -85,7 +90,7 @@ If you enable iCloud sync for your interest preferences, Apple's iCloud service 
 
 The data the app uses — your location while driving, your interest preferences, and your listening history — is stored locally on your device and protected by iOS's built-in data protection. We do not operate a user database. There is no server-side record associated with you.
 
-For the narration proxy service described in Section 4.3, we store only cached narration text keyed to a point-of-interest name. No user identifiers are stored alongside this cache. If our proxy service were compromised, there would be no user data to expose.
+For the narration proxy service described in Section 4.3, we store only cached narration text keyed to a point-of-interest name. Saved stories are not linked to you. Separately, our server keeps counts of requests by random app ID and IP address, to prevent overuse. If our proxy service were compromised, there would be no user data to expose.
 
 ---
 
@@ -117,7 +122,7 @@ If you have questions about your rights or a specific request, contact us at jef
 
 ### 8.3 All users
 
-You can delete all locally stored app data at any time by deleting the app from your device. If you have iCloud sync enabled, you can manage or delete that data through your device's iCloud settings.
+You can delete all locally stored app data at any time by deleting the app from your device.
 
 ---
 
@@ -145,7 +150,3 @@ If you have questions, concerns, or requests related to this Privacy Policy, ple
 **Website:** https://fejhog.github.io/
 
 We aim to respond to all privacy inquiries within 7 business days.
-
----
-
-*This document was drafted as a strong starting point based on the app's current architecture. It is not a substitute for legal advice. Before publishing, have this reviewed by a qualified attorney, particularly if you plan to launch in the EU/UK (GDPR), handle subscriptions at scale, or materially change the app's data practices.*
