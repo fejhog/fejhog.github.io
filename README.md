@@ -96,7 +96,7 @@ For the narration proxy service described in Section 4.3, we store only cached n
 
 ## 6. Data Retention
 
-Our server does not hold your name, an account or your location. It holds the request counts described in Section 5. Your preferences stay on your iPhone until you delete the app. Section 2.1 explains how long your listening history is kept.
+Our server does not hold your name, an account or your location. It holds the request counts described in Section 5. Request counts older than 30 days are deleted when our server starts, and daily while it runs. Your preferences stay on your iPhone until you delete the app. Section 2.1 explains how long your listening history is kept.
 
 Cached narration content on our proxy server is automatically expired after 30 days of inactivity and does not contain any personal information.
 
