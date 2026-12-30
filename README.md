@@ -71,6 +71,7 @@ HearAbout looks up places on Wikipedia and Wikidata, which are run by the Wikime
 
 - your current location, to find nearby towns
 - the names and locations of places near you
+- points along a route you choose to download, which can show where a trip starts and ends
 
 The requests do not include your name, email address or an account. As with any internet request, the Wikimedia Foundation can see your IP address. Its [privacy policy](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy) covers how it handles this data.
 
