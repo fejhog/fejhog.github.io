@@ -72,6 +72,7 @@ HearAbout looks up places on Wikipedia and Wikidata, which are run by the Wikime
 - your current location, to find nearby towns
 - the names and locations of places near you
 - points along a route or around an area you choose to download, which can show where a trip starts and ends
+- which places to get photos of, so the app can show a place's photo while its story plays (you can turn off Place Photos in the app's settings)
 
 The requests do not include your name, email address or an account. As with any internet request, the Wikimedia Foundation can see your IP address. Its [privacy policy](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy) covers how it handles this data.
 
@@ -92,6 +93,8 @@ All subscription and purchase transactions are handled entirely by Apple through
 The data the app uses — your location while driving, your interest preferences, and your listening history — is stored locally on your device and protected by iOS's built-in data protection. We do not operate a user database. The only records on our server that relate to you are the request counts described below.
 
 For the narration proxy service described in Section 4.3, we store only cached narration text keyed to a point-of-interest name. Saved stories are not linked to you. Separately, our server keeps counts of requests by random app ID and IP address, to prevent overuse.
+
+Trips and areas you download, including any photos you choose to include, are saved on your iPhone until you delete them in the app or delete the app. Your iPhone may also keep temporary copies of other photos the app has shown.
 
 ---
 
